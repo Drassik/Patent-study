@@ -39,6 +39,8 @@ counting_rules:
 # directly from the structured rules below.
 step0:
   locked_families_csv_candidates:
+    - "data/raw/00_family_roster.csv"
+    - "../data/raw/00_family_roster.csv"
     - "data/uav_core_boundary_validation/uav_final_query_families.csv"
     - "../data/uav_core_boundary_validation/uav_final_query_families.csv"
     - "data/processed/step0_uav_families.csv"
